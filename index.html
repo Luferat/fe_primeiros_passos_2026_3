@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Importa o CSS do template (principal) -->
     <link rel="stylesheet" href="css/style.css">
+    <!-- Ícone de favoritos que aparece na guia da página -->
+    <link rel="icon" href="img/logo01.jpg">
     <title>FirstSteps</title>
 </head>
 
@@ -18,7 +20,7 @@
         <header>
             <!-- Logotipo clicável para a página inicial -->
             <div class="logotitle" title="Clique para a página inicial" aria-label="Clique para a página inicial">
-                <a href="index.html">
+                <a href="index.html" id="myLogo">
                     <img src="img/logo01.jpg" alt="Logotipo do FirstSteps">
                 </a>
                 <h1>FirstSteps</h1>
@@ -131,9 +133,31 @@
             </a>
 
         </footer>
+
+        <!-- Hack para margin no final da tela -->
         <div class="end-margin">&nbsp;</div>
 
     </div>
+
+    <!-- Aviso de cookies -->
+    <div id="cookie-banner" class="cookie-banner">
+
+        <div class="cookie-text">
+            <strong>🍪 Este site utiliza cookies</strong>
+            <p>
+                Utilizamos cookies para melhorar sua experiência de navegação.
+                Ao continuar navegando, você concorda com o uso de cookies.
+            </p>
+        </div>
+
+        <button id="cookie-accept" type="button">
+            Aceitar
+        </button>
+
+    </div>
+
+    <script>const pageName = "Home Page"</script>
+    <script src="js/scripts.js"></script>
 
 </body>
 
