@@ -24,14 +24,14 @@ Referências: https://fontawesome.com
     --wrap-max-width: 1080px;
     --default-links: steelblue;
     --default-links-hover: orangered;
-    --body-background-image: url("../img/bg02.png");
+    --body-background-image: url("../img/bg03.png");
     --body-background-color: rgb(185, 185, 185);
-    --header-background-color: rgba(255, 165, 0, .8);
-    --header-logo-font: Arial, helvetica, sans-serif;
+    --header-background-color: rgba(254, 185, 58, 0.97);
+    --header-logo-font: "Arial Rounded MT Bold", Arial, helvetica, sans-serif;
     --header-title-stroke: .75px white;
     --nav-footer-background-color: black;
-    --article-section-background-color: rgba(255,255,255,.8);
-    --aside-background-color: rgba(238, 238, 238, .8);
+    --article-section-background-color: rgba(255,255,255,.97);
+    --aside-background-color: rgba(238, 238, 238, .97);
     --top-search-border: 3px dotted white;
     --nav-menu-color: white;
     --nav-menu-hover-color: white;
@@ -156,19 +156,25 @@ Referências: https://www.w3schools.com/css/css3_flexbox.asp
 
 /* Logotipo */
 .logotitle img {
-    width: 90px;
+    width: 70px;
     margin: .5rem;
     /* Deixa a imagem `quadrada`, redonda */
     display: block;
-    border-radius: 50%;
+    /* border-radius: 50%; */
 }
 
 /* Nome do site */
 .logotitle h1 {
-    font-family: var(--header-logo-font);
-    font-weight: bold;
+    font-family: "Arial Black", Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: 2.2rem;
+    /* letter-spacing: .01rem; */
     /* Experimental: adicionar uma borda ao texto */
-    -webkit-text-stroke: var(--header-title-stroke);
+    -webkit-text-stroke: .75px white;;
+}
+
+.logotitle h1 span {
+    color: steelblue;
 }
 
 /* Formulário de pesquisa no cabeçalho */
